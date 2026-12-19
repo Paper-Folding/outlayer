@@ -1,5 +1,5 @@
 import EvEmitter from "ev-emitter";
-import getSize from "get-size";
+import getSize from "./getSize.js";
 import utils from "fizzy-ui-utils";
 import Item from "./item.js";
 

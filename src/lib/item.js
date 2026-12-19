@@ -5,7 +5,7 @@
 // ----- helpers ----- //
 
 import EvEmitter from "ev-emitter";
-import getSize from "get-size";
+import getSize from "./getSize.js";
 
 // -------------------------- CSS3 support -------------------------- //
 
